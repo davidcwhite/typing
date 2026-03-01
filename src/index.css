@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #1e1e2e;
+  --color-surface: #313244;
+  --color-overlay: #45475a;
+  --color-text: #cdd6f4;
+  --color-text-dim: #6c7086;
+  --color-text-correct: #cdd6f4;
+  --color-text-error: #f38ba8;
+  --color-text-extra: #fab387;
+  --color-caret: #f5c2e7;
+  --color-accent: #cba6f7;
+  --color-green: #a6e3a1;
+  --color-yellow: #f9e2af;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-mono);
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+::selection {
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
